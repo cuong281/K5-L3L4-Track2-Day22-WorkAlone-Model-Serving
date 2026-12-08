@@ -1,6 +1,6 @@
 {
- "max_mean_kld": null,
- "min_same_top_pct": null,
- "max_vi_drop_pts": null,
- "why": ""
+ "max_mean_kld": 0.05,
+ "min_same_top_pct": 90,
+ "max_vi_drop_pts": 5,
+ "why": "Dùng ngưỡng ví dụ trong README; với 30 câu tiếng Việt, giảm tối đa 5 điểm nghĩa là chỉ được kém bản tham chiếu 1 câu."
 }
