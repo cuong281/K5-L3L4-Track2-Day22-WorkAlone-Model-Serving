@@ -1,6 +1,6 @@
 # LAB 22 · Báo cáo: engine + quant nào cho Trợ lý Vận hành trên máy của chúng tôi?
 
-Nhóm: cuong281 (làm một mình) · Máy: AMD Ryzen 5 5600H, RAM 15,4 GB, NVIDIA RTX 3050 Laptop 4 GB, Windows 11 · Engine + phiên bản: llama.cpp b12977 (commit 1579b0254), bản CUDA 13.5
+Nhóm: WorkAlone · Máy: AMD Ryzen 5 5600H, RAM 15,4 GB, NVIDIA RTX 3050 Laptop 4 GB, Windows 11 · Engine + phiên bản: llama.cpp b12977 (commit 1579b0254), bản CUDA 13.5
 Model: Qwen3-1.7B (nhỏ hơn đề vì ổ đĩa và VRAM không đủ cho 8B) · Ngày đo: 08/12/2026
 
 ## Khuyến nghị
